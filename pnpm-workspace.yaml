@@ -1,0 +1,6 @@
+packages: ['bar']
+linkWorkspacePackages: true
+catalogMode: prefer
+catalogs:
+  custom:
+    bar: 1.0.0
