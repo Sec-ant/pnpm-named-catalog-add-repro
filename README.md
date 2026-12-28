@@ -2,7 +2,7 @@
 
 On the first add of `bar@catalog:custom`, pnpm creates a default catalog that refers to another catalog. The command then rejects its own entry and leaves it in [pnpm-workspace.yaml](pnpm-workspace.yaml).
 
-[Reproduce](#reproduce) · [Workaround](#workaround-on-pnpm-12) · [Proposed fix and patch](#proposed-fix)
+For now, [specify the save target](#workaround-on-pnpm-12). The [proposed fix](#proposed-fix) makes the original command work.
 
 ## Reproduce
 
